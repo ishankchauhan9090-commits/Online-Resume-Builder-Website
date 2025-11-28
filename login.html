@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Resume Builder</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f8;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #222;
+            color: white;
+            padding: 15px 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        nav .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1e4bd1;
+        }
+
+        nav .home-btn {
+            text-decoration: none;
+            background: #1e4bd1;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        nav .home-btn:hover {
+            background: white;
+            color: #1e4bd1;
+            border: 2px solid #1e4bd1;
+        }
+
+        /* Split Hero/Login Section */
+        .hero {
+            display: flex;
+            height: calc(100vh - 70px); /* full height minus navbar */
+        }
+
+        .hero-left, .hero-right {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        /* Left side: Login form */
+        .hero-left {
+            flex-direction: column;
+            padding: 50px;
+        }
+
+        .login-container {
+            width: 100%;
+            max-width: 380px;
+            background: white;
+            padding: 90px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .login-container h1 {
+            color: #1e4bd1;
+            margin-bottom: 30px;
+        }
+
+        .login-container input {
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 20px;
+        }
+
+        .login-container button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 30px;
+            background: #1e4bd1;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .login-container button:hover {
+            background: #163a9c;
+        }
+
+        /* Right side: Image */
+        .hero-right img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 20px;
+            object-fit: cover;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .hero {
+                flex-direction: column;
+            }
+            .hero-left, .hero-right {
+                width: 100%;
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">ResumeBuilder</div>
+    <a href="home.html" class="home-btn">Home</a>
+</nav>
+
+<!-- Split Hero/Login Section -->
+<section class="hero">
+    <div class="hero-left">
+        <div class="login-container">
+            <h1><b>Login Form</b></h1>
+            <input type="email" placeholder="Enter your email" required>
+            <input type="password" placeholder="Enter your password" required>
+            <button>Login</button>
+        </div>
+    </div>
+    <div class="hero-right">
+        <img src="Writing-CV-Illustration.jpg" alt="Resume Illustration">
+    </div>
+</section>
+
+</body>
+</html>
+
+

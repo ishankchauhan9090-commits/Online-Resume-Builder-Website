@@ -1,0 +1,133 @@
+/* ====== General Styles ====== */
+/* Navbar for Resume Builder */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    color: white;
+    padding: 15px 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+nav .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e4bd1;
+}
+
+nav .home-btn {
+    text-decoration: none;
+    background: #1e4bd1;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+nav .home-btn:hover {
+    background: white;
+    color: #1e4bd1;
+    border: 2px solid #1e4bd1;
+}
+
+/* Add some top margin so form isn't hidden under navbar */
+.container {
+    margin-top: 30px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f8;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #ffffff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header select {
+    padding: 6px;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+.container {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.form-section, .resume-section {
+    width: 50%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #222;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #444;
+}
+
+/* ====== Themes ====== */
+body.dark {
+    background: #1e1e1e;
+    color: white;
+}
+body.dark .form-section, body.dark .resume-section {
+    background: #2a2a2a;
+    color: white;
+}
+body.blue {
+    background: #eaf1ff;
+}
+body.blue .form-section, body.blue .resume-section {
+    background: #ffffff;
+    border-left: 5px solid #1e4bd1;
+}
+
+/* ====== Resume Styles ====== */
+.resume-section h2 {
+    text-align: center;
+}
+
+.resume-box {
+    border: 2px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.modern-template {
+    border-left: 6px solid #007bff;
+    padding: 20px;
+}

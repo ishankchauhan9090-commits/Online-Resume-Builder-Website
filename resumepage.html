@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced Resume Builder</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- jsPDF & html2canvas for PDF download -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">ResumeBuilder</div>
+    <a href="home.html" class="home-btn">Home</a>
+</nav>
+
+<div class="container">
+    <!-- Form Section -->
+    <div class="form-section">
+        <h2>Fill Your Details</h2>
+
+        <label>Name:</label>
+        <input type="text" id="name">
+
+        <label>About You:</label>
+        <textarea id="about"></textarea>
+
+        <label>Email:</label>
+        <input type="email" id="email">
+
+        <label>Phone:</label>
+        <input type="text" id="phone">
+
+        <label>LinkedIn:</label>
+        <input type="text" id="linkedin">
+
+        <label>GitHub:</label>
+        <input type="text" id="github">
+
+        <label>Skills (comma separated):</label>
+        <input type="text" id="skills">
+
+        <label>Education:</label>
+        <textarea id="education"></textarea>
+
+        <label>Projects:</label>
+        <textarea id="projects"></textarea>
+
+        <label>Achievements:</label>
+        <textarea id="achievements"></textarea>
+
+        <label>Languages:</label>
+        <input type="text" id="languages">
+
+        <label>Certificates:</label>
+        <textarea id="certificates"></textarea>
+
+        <label>Select Template:</label>
+        <select id="template">
+            <option value="classic">Classic Template</option>
+            <option value="modern">Modern Template</option>
+        </select>
+
+        <button onclick="generateResume()">Generate Resume</button>
+        <button onclick="downloadPDF()">Download as PDF</button>
+        <button onclick="checkATS()">Check ATS Score</button>
+
+        <p id="atsScore"></p>
+    </div>
+
+    <!-- Resume Preview -->
+    <div class="resume-section" id="resume">
+        <h2>Your Resume Preview</h2>
+    </div>
+</div>
+
+</body>
+<script src="script.js"></script>
+</html>
+

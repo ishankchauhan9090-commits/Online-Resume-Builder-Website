@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Builder – Home</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f8;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 40px;
+            background: #222;
+            color: white;
+            align-items: center;
+        }
+
+        nav .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1e4bd1;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            font-size: 16px;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: #1e4bd1;
+        }
+
+        /* Hero Split Section */
+        .hero {
+            display: flex;
+            height: 90vh;
+        }
+
+        .hero-left, .hero-right {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        /* Left Side (Text + Buttons) */
+        .hero-left {
+            flex-direction: column;
+            padding: 50px;
+        }
+
+        .hero-left h1 {
+            font-size: 48px;
+            color: #1e4bd1;
+            margin-bottom: 20px;
+        }
+
+        .hero-left p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            color: #333;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border-radius: 50px;
+            background: #ffffff;
+            color: #1e4bd1;
+            font-weight: bold;
+            text-decoration: none;
+            border: 2px solid #1e4bd1;
+        }
+
+        .btn:hover {
+            background: #1e4bd1;
+            color: white;
+        }
+
+        .primary {
+            background: #1e4bd1;
+            color: white;
+        }
+
+        .primary:hover {
+            background: transparent;
+            color: #1e4bd1;
+        }
+
+        /* Right Side (Image) */
+        .hero-right img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 20px;
+            object-fit: cover;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .hero {
+                flex-direction: column;
+            }
+            .hero-left, .hero-right {
+                width: 100%;
+                padding: 30px;
+            }
+            .hero-left h1 {
+                text-align: center;
+            }
+            .hero-left p {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">ResumeBuilder</div>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="resumepage.html">Build Resume</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Split Section -->
+<section class="hero">
+    <div class="hero-left">
+        <h1>Welcome to Resume Builder</h1>
+        <p>Create a professional resume in minutes with beautiful templates and easy editing.</p>
+        <div class="btn-group">
+            <a href="login.html" class="btn">Login</a>
+            <a href="resumepage.html" class="btn primary">Start Building</a>
+        </div>
+    </div>
+    <div class="hero-right">
+        <img src="Writing-CV-Illustration.jpg" alt="Resume Illustration">
+    </div>
+</section>
+
+</body>
+</html>
